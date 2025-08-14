@@ -1,0 +1,14 @@
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/bin/Debug/net9.0/C---FreeCodeCamp-Fundamentals
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/bin/Debug/net9.0/C---FreeCodeCamp-Fundamentals.deps.json
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/bin/Debug/net9.0/C---FreeCodeCamp-Fundamentals.runtimeconfig.json
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/bin/Debug/net9.0/C---FreeCodeCamp-Fundamentals.dll
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/bin/Debug/net9.0/C---FreeCodeCamp-Fundamentals.pdb
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/obj/Debug/net9.0/C---FreeCodeCamp-Fundamentals.GeneratedMSBuildEditorConfig.editorconfig
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/obj/Debug/net9.0/C---FreeCodeCamp-Fundamentals.AssemblyInfoInputs.cache
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/obj/Debug/net9.0/C---FreeCodeCamp-Fundamentals.AssemblyInfo.cs
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/obj/Debug/net9.0/C---FreeCodeCamp-Fundamentals.csproj.CoreCompileInputs.cache
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/obj/Debug/net9.0/C---FreeCodeCamp-Fundamentals.dll
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/obj/Debug/net9.0/refint/C---FreeCodeCamp-Fundamentals.dll
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/obj/Debug/net9.0/C---FreeCodeCamp-Fundamentals.pdb
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/obj/Debug/net9.0/C---FreeCodeCamp-Fundamentals.genruntimeconfig.cache
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/obj/Debug/net9.0/ref/C---FreeCodeCamp-Fundamentals.dll

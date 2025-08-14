@@ -1,0 +1,14 @@
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Guided-project-foreach-if-array-CSharp-main/GuidedProject/Starter/bin/Debug/net8.0/Starter
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Guided-project-foreach-if-array-CSharp-main/GuidedProject/Starter/bin/Debug/net8.0/Starter.deps.json
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Guided-project-foreach-if-array-CSharp-main/GuidedProject/Starter/bin/Debug/net8.0/Starter.runtimeconfig.json
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Guided-project-foreach-if-array-CSharp-main/GuidedProject/Starter/bin/Debug/net8.0/Starter.dll
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Guided-project-foreach-if-array-CSharp-main/GuidedProject/Starter/bin/Debug/net8.0/Starter.pdb
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Guided-project-foreach-if-array-CSharp-main/GuidedProject/Starter/obj/Debug/net8.0/Starter.GeneratedMSBuildEditorConfig.editorconfig
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Guided-project-foreach-if-array-CSharp-main/GuidedProject/Starter/obj/Debug/net8.0/Starter.AssemblyInfoInputs.cache
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Guided-project-foreach-if-array-CSharp-main/GuidedProject/Starter/obj/Debug/net8.0/Starter.AssemblyInfo.cs
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Guided-project-foreach-if-array-CSharp-main/GuidedProject/Starter/obj/Debug/net8.0/Starter.csproj.CoreCompileInputs.cache
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Guided-project-foreach-if-array-CSharp-main/GuidedProject/Starter/obj/Debug/net8.0/Starter.dll
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Guided-project-foreach-if-array-CSharp-main/GuidedProject/Starter/obj/Debug/net8.0/refint/Starter.dll
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Guided-project-foreach-if-array-CSharp-main/GuidedProject/Starter/obj/Debug/net8.0/Starter.pdb
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Guided-project-foreach-if-array-CSharp-main/GuidedProject/Starter/obj/Debug/net8.0/Starter.genruntimeconfig.cache
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Guided-project-foreach-if-array-CSharp-main/GuidedProject/Starter/obj/Debug/net8.0/ref/Starter.dll

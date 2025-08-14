@@ -1,0 +1,14 @@
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/TestProject/bin/Debug/net9.0/TestProject
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/TestProject/bin/Debug/net9.0/TestProject.deps.json
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/TestProject/bin/Debug/net9.0/TestProject.runtimeconfig.json
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/TestProject/bin/Debug/net9.0/TestProject.dll
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/TestProject/bin/Debug/net9.0/TestProject.pdb
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/TestProject/obj/Debug/net9.0/TestProject.GeneratedMSBuildEditorConfig.editorconfig
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/TestProject/obj/Debug/net9.0/TestProject.AssemblyInfoInputs.cache
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/TestProject/obj/Debug/net9.0/TestProject.AssemblyInfo.cs
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/TestProject/obj/Debug/net9.0/TestProject.csproj.CoreCompileInputs.cache
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/TestProject/obj/Debug/net9.0/TestProject.dll
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/TestProject/obj/Debug/net9.0/refint/TestProject.dll
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/TestProject/obj/Debug/net9.0/TestProject.pdb
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/TestProject/obj/Debug/net9.0/TestProject.genruntimeconfig.cache
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/TestProject/obj/Debug/net9.0/ref/TestProject.dll

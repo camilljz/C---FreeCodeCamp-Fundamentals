@@ -1,0 +1,14 @@
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Challenge-project-foreach-if-array-CSharp-main/ChallengeProject/Final/bin/Debug/net8.0/Final
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Challenge-project-foreach-if-array-CSharp-main/ChallengeProject/Final/bin/Debug/net8.0/Final.deps.json
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Challenge-project-foreach-if-array-CSharp-main/ChallengeProject/Final/bin/Debug/net8.0/Final.runtimeconfig.json
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Challenge-project-foreach-if-array-CSharp-main/ChallengeProject/Final/bin/Debug/net8.0/Final.dll
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Challenge-project-foreach-if-array-CSharp-main/ChallengeProject/Final/bin/Debug/net8.0/Final.pdb
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Challenge-project-foreach-if-array-CSharp-main/ChallengeProject/Final/obj/Debug/net8.0/Final.GeneratedMSBuildEditorConfig.editorconfig
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Challenge-project-foreach-if-array-CSharp-main/ChallengeProject/Final/obj/Debug/net8.0/Final.AssemblyInfoInputs.cache
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Challenge-project-foreach-if-array-CSharp-main/ChallengeProject/Final/obj/Debug/net8.0/Final.AssemblyInfo.cs
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Challenge-project-foreach-if-array-CSharp-main/ChallengeProject/Final/obj/Debug/net8.0/Final.csproj.CoreCompileInputs.cache
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Challenge-project-foreach-if-array-CSharp-main/ChallengeProject/Final/obj/Debug/net8.0/Final.dll
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Challenge-project-foreach-if-array-CSharp-main/ChallengeProject/Final/obj/Debug/net8.0/refint/Final.dll
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Challenge-project-foreach-if-array-CSharp-main/ChallengeProject/Final/obj/Debug/net8.0/Final.pdb
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Challenge-project-foreach-if-array-CSharp-main/ChallengeProject/Final/obj/Debug/net8.0/Final.genruntimeconfig.cache
+/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Challenge-project-foreach-if-array-CSharp-main/ChallengeProject/Final/obj/Debug/net8.0/ref/Final.dll

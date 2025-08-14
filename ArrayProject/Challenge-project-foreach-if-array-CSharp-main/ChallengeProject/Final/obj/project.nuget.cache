@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "/YjdkgJn4ME=",
+  "success": true,
+  "projectFilePath": "/home/camilljz/repos/C---FreeCodeCamp-Fundamentals/ArrayProject/Challenge-project-foreach-if-array-CSharp-main/ChallengeProject/Final/Final.csproj",
+  "expectedPackageFiles": [
+    "/home/camilljz/.nuget/packages/microsoft.netcore.app.ref/8.0.18/microsoft.netcore.app.ref.8.0.18.nupkg.sha512",
+    "/home/camilljz/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.18/microsoft.aspnetcore.app.ref.8.0.18.nupkg.sha512",
+    "/home/camilljz/.nuget/packages/microsoft.netcore.app.host.linux-x64/8.0.18/microsoft.netcore.app.host.linux-x64.8.0.18.nupkg.sha512"
+  ],
+  "logs": []
+}
